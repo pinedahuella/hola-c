@@ -1,1 +1,21 @@
+# --- Nivel 2: generados por autoreconf (van al tarball, no al repo) ---
+configure
+Makefile.in
+aclocal.m4
+compile
+depcomp
+install-sh
+missing
+autom4te.cache/
+
+# --- Nivel 3: generados por ./configure y make (no van a ningun lado) ---
+Makefile
+config.log
+config.status
+.deps/
+*.o
 hola
+
+# --- Salida de make dist ---
+*.tar.gz
+hola-c-*/
